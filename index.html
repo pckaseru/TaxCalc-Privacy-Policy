@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Tax Calc 2026-27 (Aaykar Ganana)</title>
+    <title>Privacy Policy - Tax Calc. 2026-27 (Aaykar Ganana)</title>
     <!-- Google Fonts for Premium Look -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
@@ -39,9 +39,10 @@
             z-index: 100;
         }
         
-        .header-bar h2 { 
+        .header-bar .brand-title { 
             margin: 0; 
             font-size: 20px; 
+            font-weight: 700;
             letter-spacing: 0.5px; 
             display: flex;
             align-items: center;
@@ -67,7 +68,7 @@
             box-shadow: 0 4px 12px rgba(237, 137, 54, 0.5);
         }
 
-        /* Content Container with Glassmorphism touch */
+        /* Content Container */
         .container { 
             max-width: 850px; 
             margin: 40px auto; 
@@ -106,6 +107,8 @@
         }
 
         p { font-size: 15px; color: #4a5568; margin-bottom: 16px; }
+        ul { font-size: 15px; color: #4a5568; margin-bottom: 16px; padding-left: 22px; }
+        li { margin-bottom: 8px; }
         strong { color: #2d3748; font-weight: 600; }
         
         /* Footer Links */
@@ -125,7 +128,7 @@
         /* Responsive */
         @media (max-width: 600px) {
             .container { margin: 20px; padding: 25px; }
-            .header-bar h2 { font-size: 16px; }
+            .header-bar .brand-title { font-size: 16px; }
             .lang-btn { padding: 6px 15px; font-size: 12px; }
         }
     </style>
@@ -134,7 +137,7 @@
 
     <!-- CLASSIC TOP HEADER BAR -->
     <div class="header-bar">
-        <h1.5>🛡️ Tax Calc. 2026-27 </h1.5>
+        <div class="brand-title">🛡️ Tax Calc. 2026-27</div>
         <button id="toggleBtn" class="lang-btn" onclick="toggleLanguage()">हिंदी में पढ़ें</button>
     </div>
 
@@ -142,71 +145,95 @@
         <!-- =================== ENGLISH CONTENT =================== -->
         <div id="englishContent">
             <h1>Privacy Policy</h1>
-            <p><strong>Last updated:</strong> November 2026</p>
+            <p><strong>Last updated:</strong> December 2026</p>
 
-            <p>This Privacy Policy explains how we handle your data when you use the <strong>Tax Calc. 2026-27 - Aaykar Ganana</strong> application ("the App").</p>
+            <p>This Privacy Policy explains how <strong>Tax Calc. 2026-27 - Aaykar Ganana</strong> ("the App") handles and protects your information. We are committed to ensuring that your personal, salary, and tax data remain private and under your control.</p>
 
-            <h2>1. Data Collection and File Processing</h2>
-            <p>The App provides a feature to upload your original GA55 document to extract and read data for tax calculations. <strong>Please note that all document processing, data extraction, and PDF generation happen locally on your device.</strong> We do not upload, store, or share your GA55 documents, personal information, or financial data on any external servers.</p>
+            <h2>1. GA-55 PDF Processing, Direct Share &amp; File Access</h2>
+            <p>The App allows you to import your GA-55 salary statement either by selecting a file inside the App or by using the Android <strong>"Share" / "Open With"</strong> menu directly from your File Manager, WhatsApp, or other apps.</p>
+            <ul>
+                <li><strong>100% On-Device Processing:</strong> All PDF reading, financial year verification (FY 2026-27), salary/deduction extraction, and individual or combined PDF report generation happen <strong>strictly locally on your device</strong>.</li>
+                <li><strong>No Server Uploads:</strong> We never upload, transmit, store, or share your GA-55 PDFs, PAN, TAN, bank account numbers, GPF/SI details, or calculated tax records on any external server.</li>
+                <li><strong>Temporary URI Access:</strong> When you open or share a PDF from another app, the App reads only that specific user-selected file stream in memory to auto-fill your form and does not scan or access any other files on your storage.</li>
+            </ul>
 
-            <h2>2. App Lock & Biometric Security (New)</h2>
-            <p>To enhance your privacy, the App offers an "App Lock" feature utilizing your device's built-in fingerprint or PIN authentication. <strong>We do not collect, store, transmit, or have direct access to your biometric data (fingerprints or face scans).</strong> This authentication is processed entirely by your Android device's native operating system to securely unlock the App locally.</p>
+            <h2>2. App Lock &amp; Biometric Security</h2>
+            <p>To protect your saved employee records on your phone, the App provides an optional "App Lock" feature using your device's built-in fingerprint, face unlock, or PIN/pattern authentication. <strong>We do not collect, store, or have access to your biometric data.</strong> All authentication is handled securely by your Android operating system locally.</p>
 
-            <h2>3. Live Updates & Firebase Services</h2>
-            <p>The App uses <strong>Firebase Realtime Database</strong> (by Google) to fetch live breaking news banners, tax circulars, and notifications. This service retrieves public information published by the admin.</p>
+            <h2>3. Live Tax Updates, Analytics &amp; Firebase Services</h2>
+            <p>The App uses trusted Google Firebase services to keep you informed and improve app stability:</p>
+            <ul>
+                <li><strong>Firebase Realtime Database:</strong> Used to fetch live breaking news banners, tax circulars, DA/rate updates, and official PDF links published by the admin.</li>
+                <li><strong>Firebase Analytics:</strong> Used to collect anonymous app usage statistics (such as screen visits and app performance) to improve features and fix bugs. It does not collect your personal tax entries or GA-55 contents.</li>
+            </ul>
 
-            <h2>4. User Comments & Anonymous Device ID (UUID)</h2>
-            <p>The App features a discussion/reply section for news updates. If you choose to post a comment, the name you provide (optional) and your message are stored securely in our Firebase database. To allow you to manage and edit your comments without requiring a user login/account, the App generates an anonymous, random Unique Identifier (UUID) saved locally on your device. <strong>We do not access, collect, or track your real hardware Device ID (such as IMEI or MAC address).</strong> The UUID is used strictly for managing your comments within the app.</p>
+            <h2>4. User Comments &amp; Anonymous Device ID (UUID)</h2>
+            <p>The App includes a discussion/comment section on tax news updates. If you choose to post a comment, your optional display name and message are stored in our Firebase database. To let you edit or delete your own comments without creating an account or logging in, the App generates a random, anonymous Unique Identifier (UUID) stored locally on your device. <strong>We do not collect or track hardware identifiers such as IMEI, serial number, or MAC address.</strong></p>
 
-            <h2>5. Advertisements and Third-Party Services</h2>
-            <p>The App is supported by advertisements. We use third-party advertising services (such as Google AdMob) to serve Banner, Interstitial, and App Open ads. These third-party networks may collect and use non-personal data, such as your device's Advertising ID, IP address, and usage information, to provide personalized or non-personalized ads. We do not share your tax data or GA55 information with these advertisers.</p>
+            <h2>5. Advertisements &amp; Rewarded Ad-Free Access</h2>
+            <p>To keep the App free for all employees, we use <strong>Google AdMob</strong> to display Banner, Interstitial, App Open, and optional Rewarded Video ads (such as unlocking temporary ad-free sessions or generating combined multi-employee PDF summaries). Google AdMob may use your device's Advertising ID, IP address, and general interaction signals to serve ads in accordance with Google's Privacy Policy. Your personal tax and salary figures are never shared with ad networks.</p>
 
-            <h2>6. Internet Permission</h2>
-            <p>The App requires internet permission to fetch live tax updates, load advertisements, check for app updates, post user comments, and open official PDF links. It does not use the internet to secretly upload your private tax data.</p>
+            <h2>6. Permissions &amp; Internet Usage</h2>
+            <p>The App requires internet access solely to load live tax news/circulars, display advertisements, check for Google Play in-app updates, sync user comments, and open external circular links. Your offline tax calculations and saved records remain accessible even without an active internet connection.</p>
 
-            <h2>7. Local Storage</h2>
-            <p>The App saves your preferences, salary entries, anonymous UUID, App Lock status, and generated PDF files locally on your device's storage for your convenience. This data remains strictly on your device.</p>
+            <h2>7. Local Data Storage &amp; User Control</h2>
+            <p>All employee profiles, remembered office/DDO defaults, salary tables, App Lock preferences, and generated tax PDFs are saved locally on your device. You have full control to edit, delete individual or multiple records inside the App, or clear all data anytime by clearing the App's storage or uninstalling the App.</p>
 
-            <h2>8. Changes to This Privacy Policy</h2>
-            <p>We may update our Privacy Policy from time to time. We advise you to review this page periodically for any changes. Changes are effective immediately upon posting.</p>
+            <h2>8. Disclaimer</h2>
+            <p>Tax Calc. 2026-27 is an independent utility tool designed to assist government employees in estimating income tax (New Tax Regime) and organizing GA-55 data. It is not affiliated with any government department. Users are advised to verify final figures with official department records and income tax rules.</p>
 
-            <h2 id="contact">9. Contact Us</h2>
-            <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: <a href="mailto:pc.muhal@gmail.com">pc.muhal@gmail.com</a></p>
+            <h2>9. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time as new features are added. Any updates will be reflected on this page with a revised "Last updated" date.</p>
+
+            <h2 id="contact">10. Contact Us</h2>
+            <p>If you have any questions, feedback, or privacy concerns, please contact us at: <a href="mailto:pc.muhal@gmail.com">pc.muhal@gmail.com</a></p>
         </div>
 
         <!-- =================== HINDI CONTENT =================== -->
         <div id="hindiContent" style="display: none;">
             <h1>गोपनीयता नीति (Privacy Policy)</h1>
-            <p><strong>अंतिम अपडेट:</strong> नवम्बर 2026</p>
+            <p><strong>अंतिम अपडेट:</strong> दिसम्बर 2026</p>
 
-            <p>यह गोपनीयता नीति बताती है कि जब आप <strong>Tax Calc. 2026-27 (आयकर गणना)</strong> ऐप का उपयोग करते हैं, तो हम आपके डेटा को कैसे सुरक्षित रखते हैं।</p>
+            <p>यह गोपनीयता नीति बताती है कि <strong>Tax Calc. 2026-27 (आयकर गणना)</strong> ऐप आपकी जानकारी को कैसे सुरक्षित रखता है। हम यह सुनिश्चित करने के लिए प्रतिबद्ध हैं कि आपका व्यक्तिगत, वेतन और आयकर डेटा पूरी तरह सुरक्षित और आपके नियंत्रण में रहे।</p>
 
-            <h2>1. डेटा संग्रह और फ़ाइल प्रोसेसिंग</h2>
-            <p>यह ऐप आपको अपना मूल GA55 प्रपत्र अपलोड करके डेटा पढ़ने की सुविधा देता है। <strong>कृपया ध्यान दें कि दस्तावेज़ पढ़ने, डेटा निकालने और PDF बनाने की पूरी प्रक्रिया केवल आपके मोबाइल/डिवाइस के अंदर ही होती है।</strong> हम आपके GA55 दस्तावेज़ या किसी भी व्यक्तिगत/वित्तीय डेटा को अपने सर्वर पर अपलोड, स्टोर या शेयर नहीं करते हैं।</p>
+            <h2>1. GA-55 PDF प्रोसेसिंग, डायरेक्ट शेयर और फ़ाइल एक्सेस</h2>
+            <p>यह ऐप आपको ऐप के अंदर से फाइल चुनने के साथ-साथ अपने File Manager, WhatsApp या अन्य ऐप्स से सीधे <strong>"Share" / "Open With"</strong> विकल्प के ज़रिए अपना मूल GA-55 प्रपत्र इम्पोर्ट करने की सुविधा देता है।</p>
+            <ul>
+                <li><strong>100% डिवाइस पर प्रोसेसिंग:</strong> PDF पढ़ने, वित्तीय वर्ष (FY 2026-27) की जाँच करने, वेतन/कटौती डेटा निकालने और एकल या संयुक्त (All Employees) PDF रिपोर्ट बनाने की पूरी प्रक्रिया <strong>केवल आपके मोबाइल/डिवाइस के अंदर ही</strong> होती है।</li>
+                <li><strong>कोई सर्वर अपलोड नहीं:</strong> हम आपके GA-55 दस्तावेज़, PAN, TAN, बैंक खाता संख्या, GPF/SI विवरण या आयकर गणना को किसी भी बाहरी सर्वर पर अपलोड, स्टोर या शेयर नहीं करते हैं।</li>
+                <li><strong>अस्थायी फ़ाइल एक्सेस:</strong> जब आप किसी अन्य ऐप से PDF शेयर या ओपन करते हैं, तो ऐप केवल आपके द्वारा चुनी गई उसी फ़ाइल को मेमोरी में पढ़कर फ़ॉर्म भरता है और आपके फोन की किसी अन्य फ़ाइल को स्कैन या एक्सेस नहीं करता है।</li>
+            </ul>
 
-            <h2>2. ऐप लॉक और बायोमेट्रिक सुरक्षा (नया)</h2>
-            <p>आपकी गोपनीयता (Privacy) को और सुरक्षित बनाने के लिए, ऐप में 'ऐप लॉक' की सुविधा दी गई है जो आपके फोन के फिंगरप्रिंट या पिन का उपयोग करती है। <strong>हम आपका बायोमेट्रिक डेटा (फिंगरप्रिंट आदि) कभी भी एक्सेस, स्टोर या किसी सर्वर पर सेंड नहीं करते हैं।</strong> यह ऑथेंटिकेशन पूरी तरह से आपके Android डिवाइस के ऑपरेटिंग सिस्टम द्वारा लोकल लेवल पर प्रोसेस किया जाता है।</p>
+            <h2>2. ऐप लॉक और बायोमेट्रिक सुरक्षा</h2>
+            <p>आपके फोन में सेव कार्मिकों के रिकॉर्ड को सुरक्षित रखने के लिए ऐप में 'ऐप लॉक' की सुविधा दी गई है, जो आपके डिवाइस के फिंगरप्रिंट, फेस अनलॉक या पिन/पैटर्न का उपयोग करती है। <strong>हम आपका बायोमेट्रिक डेटा कभी भी एकत्र, स्टोर या एक्सेस नहीं करते हैं।</strong> यह सुरक्षा जांच पूरी तरह से आपके Android सिस्टम द्वारा लोकल स्तर पर की जाती है।</p>
 
-            <h2>3. लाइव अपडेट और फ़ायरबेस सेवाएं</h2>
-            <p>ऐप लाइव ब्रेकिंग न्यूज़ बैनर, टैक्स सर्कुलर और नोटिफिकेशन प्राप्त करने के लिए <strong>Firebase Realtime Database</strong> का उपयोग करता है। यह सेवा केवल एडमिन द्वारा पब्लिश की गई सार्वजनिक जानकारी को डाउनलोड करती है।</p>
+            <h2>3. लाइव अपडेट, एनालिटिक्स और फ़ायरबेस सेवाएं</h2>
+            <p>ऐप आपको नवीनतम जानकारी देने और ऐप के प्रदर्शन को बेहतर बनाने के लिए Google की विश्वसनीय Firebase सेवाओं का उपयोग करता है:</p>
+            <ul>
+                <li><strong>Firebase Realtime Database:</strong> इसका उपयोग एडमिन द्वारा जारी लाइव ब्रेकिंग न्यूज़ बैनर, टैक्स सर्कुलर, DA अपडेट और आधिकारिक PDF लिंक डाउनलोड करने के लिए किया जाता है।</li>
+                <li><strong>Firebase Analytics:</strong> इसका उपयोग ऐप की स्थिरता सुधारने और तकनीकी त्रुटियों (बग्स) को ठीक करने के लिए अनाम उपयोग आँकड़े (जैसे स्क्रीन विज़िट) समझने हेतु किया जाता है। इसमें आपका व्यक्तिगत टैक्स या GA-55 डेटा शामिल नहीं होता।</li>
+            </ul>
 
             <h2>4. यूज़र कमेंट्स और अनाम डिवाइस आईडी (UUID)</h2>
-            <p>हमारा ऐप न्यूज़ अपडेट्स पर चर्चा (कमेंट/रिप्लाई) करने की सुविधा देता है। यदि आप कोई कमेंट करते हैं, तो आपका दिया गया नाम (वैकल्पिक) और आपका मैसेज हमारे Firebase डेटाबेस में सुरक्षित रूप से सेव होता है। आपको बिना लॉगिन के अपने कमेंट एडिट करने की सुविधा देने के लिए, ऐप एक अनाम और रैंडम यूनिक आईडी (UUID) जनरेट करता है जो आपके डिवाइस की लोकल मेमोरी में सेव होती है। <strong>हम आपके फोन की असली हार्डवेयर आईडी (जैसे IMEI या MAC एड्रेस) नहीं लेते हैं।</strong></p>
+            <p>ऐप में टैक्स न्यूज़ अपडेट्स पर चर्चा (कमेंट/रिप्लाई) करने की सुविधा दी गई है। यदि आप कोई कमेंट पोस्ट करते हैं, तो आपका दिया गया नाम (वैकल्पिक) और संदेश हमारे Firebase डेटाबेस में सुरक्षित रूप से सेव होता है। बिना लॉगिन या अकाउंट बनाए आपको अपने कमेंट एडिट या डिलीट करने की सुविधा देने के लिए ऐप एक अनाम और रैंडम यूनिक आईडी (UUID) जनरेट करता है, जो आपके डिवाइस की लोकल मेमोरी में सेव रहती है। <strong>हम आपके फोन की हार्डवेयर आईडी (जैसे IMEI या MAC एड्रेस) एकत्र नहीं करते हैं।</strong></p>
 
-            <h2>5. विज्ञापन (Advertisements) और थर्ड-पार्टी सेवाएं</h2>
-            <p>यह ऐप विज्ञापनों द्वारा समर्थित है। ऐप में विज्ञापन दिखाने के लिए हम Google AdMob का उपयोग करते हैं। ये थर्ड-पार्टी नेटवर्क प्रासंगिक विज्ञापन दिखाने के लिए आपके डिवाइस की एडवरटाइजिंग आईडी और आईपी एड्रेस एकत्र कर सकते हैं। हम आपका टैक्स डेटा या GA55 की जानकारी इन विज्ञापनदाताओं के साथ कभी साझा नहीं करते हैं।</p>
+            <h2>5. विज्ञापन (Advertisements) और रिवार्डेड एड-फ़्री सुविधा</h2>
+            <p>सभी कार्मिकों के लिए ऐप को निःशुल्क बनाए रखने हेतु हम विज्ञापन दिखाने के लिए <strong>Google AdMob</strong> का उपयोग करते हैं (जिसमें बैनर, इंटरस्टीशियल, ऐप ओपन और वैकल्पिक रिवार्डेड वीडियो विज्ञापन—जैसे अस्थायी एड-फ़्री समय या सभी कार्मिकों की संयुक्त PDF बनाने के लिए—शामिल हैं)। Google AdMob विज्ञापन दिखाने के लिए आपकी Advertising ID और IP एड्रेस का उपयोग कर सकता है। आपका व्यक्तिगत वेतन या टैक्स डेटा विज्ञापनदाताओं के साथ कभी साझा नहीं किया जाता।</p>
 
-            <h2>6. इंटरनेट की अनुमति</h2>
-            <p>ऐप को लाइव टैक्स अपडेट प्राप्त करने, विज्ञापन दिखाने, और आधिकारिक पीडीएफ लिंक खोलने के लिए इंटरनेट की आवश्यकता होती है। यह आपके निजी टैक्स डेटा को इंटरनेट पर अपलोड करने के लिए कभी भी इंटरनेट का उपयोग नहीं करता है।</p>
+            <h2>6. अनुमतियाँ और इंटरनेट का उपयोग</h2>
+            <p>ऐप को लाइव टैक्स अपडेट प्राप्त करने, विज्ञापन लोड करने, Google Play इन-ऐप अपडेट जाँचने, यूज़र कमेंट्स सिंक करने और आधिकारिक सर्कुलर लिंक खोलने के लिए इंटरनेट की आवश्यकता होती है। आपके सेव किए गए रिकॉर्ड और गणनाएं बिना इंटरनेट के भी ऑफलाइन उपलब्ध रहती हैं।</p>
 
-            <h2>7. लोकल स्टोरेज (डिवाइस मेमोरी)</h2>
-            <p>आपकी सुविधा के लिए, ऐप आपके द्वारा दर्ज किए गए वेतन विवरण, अनाम UUID, ऐप लॉक की सेटिंग और बनाई गई PDF फ़ाइलों को आपके डिवाइस के लोकल स्टोरेज में ही सुरक्षित रखता है।</p>
+            <h2>7. लोकल स्टोरेज और डेटा पर आपका नियंत्रण</h2>
+            <p>सभी कार्मिकों के प्रपत्र, याद रखी गई Office/DDO जानकारी, वेतन तालिकाएं, ऐप लॉक सेटिंग और बनाई गई PDF फ़ाइलें केवल आपके डिवाइस के लोकल स्टोरेज में सुरक्षित रहती हैं। आप ऐप के अंदर से कभी भी किसी भी रिकॉर्ड को एडिट या डिलीट कर सकते हैं, या ऐप का डेटा क्लियर/अनइंस्टॉल करके पूरी जानकारी हटा सकते हैं।</p>
 
-            <h2>8. नीति में बदलाव</h2>
-            <p>हम समय-समय पर अपनी गोपनीयता नीति को अपडेट कर सकते हैं। इसलिए, हम आपको सलाह देते हैं कि आप किसी भी बदलाव के लिए समय-समय पर इस पेज को देखते रहें।</p>
+            <h2>8. अस्वीकरण (Disclaimer)</h2>
+            <p>Tax Calc. 2026-27 एक स्वतंत्र सहायक टूल है जिसे कर्मचारियों की आयकर गणना (New Tax Regime) और GA-55 विवरण व्यवस्थित करने की सुविधा के लिए बनाया गया है। यह किसी भी सरकारी विभाग से संबद्ध नहीं है। अंतिम आयकर निर्धारण के लिए आधिकारिक विभागीय दस्तावेज़ों व आयकर नियमों से मिलान अवश्य करें।</p>
 
-            <h2 id="contact">9. संपर्क करें</h2>
-            <p>यदि हमारी गोपनीयता नीति के बारे में आपके कोई प्रश्न या सुझाव हैं, तो बेझिझक हमसे संपर्क करें: <a href="mailto:pc.muhal@gmail.com">pc.muhal@gmail.com</a></p>
+            <h2>9. नीति में बदलाव</h2>
+            <p>नए फीचर्स जुड़ने पर हम समय-समय पर इस गोपनीयता नीति को अपडेट कर सकते हैं। किसी भी बदलाव की जानकारी इस पेज पर नई "अंतिम अपडेट" तारीख के साथ उपलब्ध होगी।</p>
+
+            <h2 id="contact">10. संपर्क करें</h2>
+            <p>यदि हमारी गोपनीयता नीति के बारे में आपके कोई प्रश्न, सुझाव या चिंताएं हैं, तो बेझिझक हमसे संपर्क करें: <a href="mailto:pc.muhal@gmail.com">pc.muhal@gmail.com</a></p>
         </div>
 
         <!-- FOOTER QUICK LINKS -->
